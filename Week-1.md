@@ -118,3 +118,6 @@
       * request uri: `PUT /api/milestones/:num`
       * request data: `{ title, dueDate, description }`
       * response: `{ success }`
+
+### iOS 기능 명세
+  * https://docs.google.com/spreadsheets/d/1IujeyVnJQMxBj4svZm9n7yNFfdhYMCcLaFe3nrVelfk/edit#gid=0
