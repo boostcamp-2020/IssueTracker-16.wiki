@@ -1,5 +1,3 @@
-# Week1 Day1
-
 * Git 브랜치 전략
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
