@@ -1,12 +1,14 @@
-* Git 브랜치 전략
+# Ground Rule
+
+### Git 브랜치 전략
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
-* .gitignore 생성
+### .gitignore 생성
   * gitignore.io
   * [Swift, macOs, Xcode, CocoaPods, Node, react, Intellij]
-* 폴더 분할
+### 폴더 분할
     * server / client / iOS
-* 커밋 메시지 규칙
+### 커밋 메시지 규칙
   > 참고
   > https://github.com/connect-foundation/2019-10/pull/237/commits
 
@@ -40,12 +42,14 @@
 
     ```
     
-* 데이터 모델링
+# 산출물
+
+### 데이터 모델링
   * dbdiagram.io 사용
   * https://dbdiagram.io/d/5f9662dd3a78976d7b791f5f
   * ![Untitled](https://user-images.githubusercontent.com/44656036/97143785-b0041680-17a6-11eb-9164-876fed6305ac.png)
 
-* 기능명세서
+### 기능명세서
   * 레이블 (1주차)
     * 리스트
     * 추가
@@ -69,7 +73,7 @@
     * OAuth Github (필수)
     * 로컬 로그인, 회원가입 (선택)
 
-* ### week 1 상세 기능 API 명세
+### week 1 상세 기능 API 명세
   * 레이블
     * 리스트
       * request uri: `GET /api/labels`
