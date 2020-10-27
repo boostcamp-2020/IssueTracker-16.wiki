@@ -1,4 +1,4 @@
-## Day2
+## Day 2
 Web
 - Done
   - express generator로 초기 세팅
