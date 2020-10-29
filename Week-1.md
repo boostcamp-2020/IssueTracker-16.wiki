@@ -75,10 +75,13 @@
 
 ### week 1 상세 기능 API 명세
   * 레이블
-    * 리스트
+    * 전체 목록 조회
       * request uri: `GET /api/labels`
       * response: `[{ num, name, color, description } , ...]`
       * 레이블 이름, 배경색, 설명 한 줄로
+    * 단일 레이블 조회
+      * request uri: `GET /api/labels/:num`
+      * response: `{ num, name, color, description }`
     * 추가
       * request uri: `POST /api/labels`
       * request data: `{ name, color, description }`
