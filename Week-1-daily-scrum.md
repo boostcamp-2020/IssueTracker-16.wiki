@@ -39,3 +39,23 @@ iOS
   - To do
     - milestone 작업
     - network 통신을 위한 세팅
+
+## Day 4
+- Web (김석중, 시경덕, 양아림)
+  - Done
+    - client 와 server에 각각 eslint를 적용하고, web 전체 디렉토리에 husky, lint-staged 설정
+    - husky와 lint-staged를 적용하는 과정에서 오류가 생겨서 디렉토리 구조를 여러번 변경
+    - Label 관련된 API 구현 
+      - API 명세서에 작성한 생성, 조회, 수정, 삭제  API 
+  - To do
+    - Label API 약간 수정
+    - milestone API 구현
+    - 클라우드 설정 및 API 서버 배포
+
+- iOS (최철웅, 홍경표)
+  - Done
+    - network 세팅 완료
+    - 마일스톤 관련 UI 구현
+  - To do
+    - API 적용 및 테스트
+    - 상세 UI 구현
