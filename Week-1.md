@@ -122,5 +122,8 @@
       * request data: `{ title, dueDate, description }`
       * response: `{ success }`
 
+### API 명세서
+- https://documenter.getpostman.com/view/12312893/TVYJ6xUf
+
 ### iOS 기능 명세
   * https://docs.google.com/spreadsheets/d/1IujeyVnJQMxBj4svZm9n7yNFfdhYMCcLaFe3nrVelfk/edit#gid=0
