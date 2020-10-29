@@ -52,10 +52,16 @@ iOS
     - milestone API 구현
     - 클라우드 설정 및 API 서버 배포
 
-- iOS (최철웅, 홍경표)
+- iOS
   - Done
-    - network 세팅 완료
-    - 마일스톤 관련 UI 구현
+    - 최철웅
+      - 로그인 view 구현
+      - network 세팅 완료
+      - 마일스톤 관련 UI 구현
+    - 홍경표
+      - color picker 구현
+      - network 세팅 완료
+      - 마일스톤 관련 UI 구현
   - To do
     - API 적용 및 테스트
     - 상세 UI 구현
