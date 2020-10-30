@@ -27,7 +27,7 @@
 
 ### 🗓 Minutes of meeting
 
-- Week 1
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - Week 2
 - Week 3
 
