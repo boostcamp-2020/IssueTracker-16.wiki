@@ -18,14 +18,7 @@ master
   * `Swift`, `macOs`, `Xcode`, `CocoaPods`, `Node`, `react`, `Intellij`
     > https://www.toptal.com/developers/gitignore
 
-### 프로젝트 구조
-```
-issueTracker
-ㄴ iOS
-ㄴ web
-  ㄴ server
-  ㄴ client
-```
+
 ### 커밋 메시지 규칙
   > 참고
   > https://github.com/connect-foundation/2019-10/pull/237/commits
