@@ -13,11 +13,13 @@ GET /api/labels
 GET /api/labels/:num
 ```
 - response status code
+
 code | 설명
 --- | ---
 200 | 정상적으로 생성
 404 | 조회를 요청한 번호가 없는 경우
 500 | 내부 서버 에러
+
 - response
 ```
 { num, name, color, description }
@@ -31,11 +33,13 @@ POST /api/labels
 { name, color, description }
 ```
 - response status code
+
 code | 설명
 --- | ---
 200 | 정상적으로 생성
 409 | 레이블 이름이 이미 존재하는 경우
 500 | 내부 서버 에러
+
 - response
 ```
 { success }
@@ -44,12 +48,14 @@ code | 설명
 ```http
 DELETE /api/labels/:num
 ```
+
 - response status code
 code | 설명
 --- | ---
 200 | 정상적으로 생성
 404 | 삭제를 요청한 번호가 없는 경우
 500 | 내부 서버 에러
+
 - response
 ```
 { success }
@@ -62,12 +68,14 @@ PUT /api/labels/:num
 ```
 { name, color, description }
 ```
+
 - response status code
 code | 설명
 --- | ---
 200 | 정상적으로 생성
 404 | 수정을 요청한 번호가 없는 경우
 500 | 내부 서버 에러
+
 - response
 ```
 { success }
