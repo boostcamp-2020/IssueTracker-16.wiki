@@ -1,4 +1,4 @@
-### API docs
+### API docs - Post man
 > https://documenter.getpostman.com/view/12312893/TVYJ6xUf
 
 ### API 명세서
