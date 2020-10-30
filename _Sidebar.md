@@ -19,26 +19,37 @@
   </ul>
 </details>
 
-### 🗓 Daily Scrum
-
-- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-daily-scrum)
-- Week 2
-- Week 3
-
-### 🗓 Minutes of meeting
-
-- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- Week 2
-- Week 3
-
-### 🗓 Peer Session
-
-- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-peer-session)
-- Week2
-- Week3
-
 ### ⭐️ Output
 - [W1_Demo](https://github.com/boostcamp-2020/IssueTracker-16/wiki/첫-번째-주-데모)
 - W2_Demo
 - W3_Demo
 - FINAL
+
+<hr/>
+
+<details>
+  <summary><b>🗓 Daily Scrum</b></summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-daily-scrum'>Week 1</a></li>
+    <li>Week 2</li>
+    <li>Week 3</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🗓 Minutes of meeting</b></summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-%ED%9A%8C%EC%9D%98%EB%A1%9D'>Week 1</a></li>
+    <li>Week 2</li>
+    <li>Week 3</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🗓 Peer Session</b></summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-peer-session'>Week 1</a></li>
+    <li>Week 2</li>
+    <li>Week 3</li>
+  </ul>
+</details>
