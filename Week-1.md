@@ -1,11 +1,4 @@
-
-    
 # 산출물
-
-### 데이터 모델링
-  * dbdiagram.io 사용
-  * https://dbdiagram.io/d/5f9662dd3a78976d7b791f5f
-  * ![Untitled](https://user-images.githubusercontent.com/44656036/97143785-b0041680-17a6-11eb-9164-876fed6305ac.png)
 
 ### 기능명세서
   * 레이블 (1주차)
