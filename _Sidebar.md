@@ -17,7 +17,7 @@
 - Week 3
 
 ### 🗒 API details 
-- [common](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-%EC%84%9C%EB%B2%84-%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
+- [API Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
 - [label](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Label)
 - [milestone](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone)
 
