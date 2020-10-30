@@ -22,9 +22,23 @@
     * OAuth Github (필수)
     * 로컬 로그인, 회원가입 (선택)
 
-### API 명세
-  * 레이블
-    * 전체 목록 조회
+## API 명세
+### 레이블
+- 전체 목록 조회
+```http
+GET /api/labels
+```
+```json
+[
+  { 
+    num, 
+    name, 
+    color, 
+    description 
+  }, 
+  ...
+]
+```
       * request uri: `GET /api/labels`
       * response: `[{ num, name, color, description } , ...]`
       * 레이블 이름, 배경색, 설명 한 줄로
