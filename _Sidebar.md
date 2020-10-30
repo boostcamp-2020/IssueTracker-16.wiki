@@ -9,13 +9,6 @@
 - Web
 - iOS
 
-
-### 🗓 Daily Scrum
-
-- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-daily-scrum)
-- Week 2
-- Week 3
-
 ### 🗒 API Details
 - [Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
 - <details>
@@ -26,4 +19,15 @@
   </ul>
 </details>
 
+### 🗓 Daily Scrum
+
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-daily-scrum)
+- Week 2
+- Week 3
+
+### 🗓 Minutes of meeting
+
+- Week 1
+- Week 2
+- Week 3
 
