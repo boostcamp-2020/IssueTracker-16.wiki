@@ -6,6 +6,9 @@
 
 ### ❗️Ground Rules
 - [Common rule](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule)
+- Web
+- iOS
+
 
 ### 🗂 데일리 스크럼
 
