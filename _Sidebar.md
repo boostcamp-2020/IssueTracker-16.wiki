@@ -5,7 +5,7 @@
 
 
 ### ❗️Ground Rules
-- [Common rule](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule)
+- [Common](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule)
 - Web
 - iOS
 
@@ -19,7 +19,7 @@
 ### 🗒 API Details
 - [Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
 - <details>
-  <summary>details</summary>
+  <summary>Details</summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Label'>label</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone'>milestone</a></li>
