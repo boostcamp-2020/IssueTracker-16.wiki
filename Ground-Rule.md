@@ -3,6 +3,17 @@
 ### Git 브랜치 전략
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
+### 브랜치 네이밍
+```
+master
+|\_dev
+   |__dev_web
+        |   \_feat/server/{기능}
+        |   \_feat/client/{기능}
+   |__dev_iOS
+        |   \_feat/iOS/{기능}
+|\_release
+```
 ### .gitignore 생성
   * `Swift`, `macOs`, `Xcode`, `CocoaPods`, `Node`, `react`, `Intellij`
     > https://www.toptal.com/developers/gitignore
