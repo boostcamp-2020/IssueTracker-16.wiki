@@ -41,9 +41,10 @@ code | 설명
 500 | 내부 서버 에러
 
 - response
-```
-{ success }
-```
+{ 
+  success,
+  message: 에러시에만 에러 메시지가 응답에 포함됨
+}
 ### 레이블 삭제
 ```http
 DELETE /api/labels/:num
@@ -53,14 +54,15 @@ DELETE /api/labels/:num
 
 code | 설명
 --- | ---
-200 | 정상적으로 생성
+200 | 정상적으로 삭제
 404 | 삭제를 요청한 번호가 없는 경우
 500 | 내부 서버 에러
 
 - response
-```
-{ success }
-```
+{ 
+  success,
+  message: 에러시에만 에러 메시지가 응답에 포함됨
+}
 ### 레이블 수정
 ```http
 PUT /api/labels/:num
@@ -74,11 +76,12 @@ PUT /api/labels/:num
 
 code | 설명
 --- | ---
-200 | 정상적으로 생성
+200 | 정상적으로 수정
 404 | 수정을 요청한 번호가 없는 경우
 500 | 내부 서버 에러
 
 - response
-```
-{ success }
-```
+{ 
+  success,
+  message: 에러시에만 에러 메시지가 응답에 포함됨
+}
