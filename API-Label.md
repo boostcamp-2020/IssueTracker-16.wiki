@@ -50,6 +50,7 @@ DELETE /api/labels/:num
 ```
 
 - response status code
+
 code | 설명
 --- | ---
 200 | 정상적으로 생성
@@ -70,6 +71,7 @@ PUT /api/labels/:num
 ```
 
 - response status code
+
 code | 설명
 --- | ---
 200 | 정상적으로 생성
