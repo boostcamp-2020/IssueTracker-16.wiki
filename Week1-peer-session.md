@@ -1,9 +1,9 @@
 # 1주차 피어세션 8그룹
 
 - 작성일 : 2020. 10. 31.
-- 참여자
-  [15조][group15]: 김신우, 유시형, 문혜라, 박진용, 강근우
-  [16조][group16]: 시경덕, 양아림, 김석중, 홍경표, 최철웅
+- 참여자 :
+  - [[15조]][group15] : 김신우, 유시형, 문혜라, 박진용, 강근우
+  - [[16조]][group16] : 시경덕, 양아림, 김석중, 홍경표, 최철웅
 
 [group15]: https://github.com/boostcamp-2020/IssueTracker-15
 [group16]: https://github.com/boostcamp-2020/IssueTracker-16
@@ -69,10 +69,11 @@
 <img src = "https://lh3.googleusercontent.com/proxy/MAcDPvueyG1Hxlbg2AqXCL9js70A1tvgoY4y5u9tvTWMSFuLXuo00TSPVFWg6rgvUJh-o7wda53MuDhgky91dJ3hEknYBAQRmQ"  height=200px>
     - MVVM
 <img src = "https://wnstkdyu.github.io/2018/04/20/mvvmdesignpattern/mvvm.png" height="200px">
+
 - 이번에는 MVVM을 도전해보는 마음으로..! :thinking_face: 
 - 💯 
 
-`갓우 갓시형님 저희꺼 코드리뷰 해주러 종종 놀러오세요 
+갓신우 갓시형님 저희꺼 코드리뷰 해주러 종종 놀러오세요 
 
 15조화이팅
 ### 공통
