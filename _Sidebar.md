@@ -23,8 +23,6 @@
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Label'>label</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone'>milestone</a></li>
-    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
-    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
   </ul>
 </details>
 
