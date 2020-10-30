@@ -1,3 +1,6 @@
+### API 명세서
+- https://documenter.getpostman.com/view/12312893/TVYJ6xUf
+
 ### 기능명세서
   * 레이블
     * 리스트
@@ -22,68 +25,53 @@
     * OAuth Github (필수)
     * 로컬 로그인, 회원가입 (선택)
 
-## API 명세
-### 레이블
-- 전체 목록 조회
+# API 명세
+## 레이블
+### 전체 목록 조회
 ```http
 GET /api/labels
 ```
-```json
-[
-  { 
-    num, 
-    name, 
-    color, 
-    description 
-  }, 
-  ...
-]
+- response
 ```
-      * request uri: `GET /api/labels`
-      * response: `[{ num, name, color, description } , ...]`
-      * 레이블 이름, 배경색, 설명 한 줄로
-    * 단일 레이블 조회
-      * request uri: `GET /api/labels/:num`
-      * response: `{ num, name, color, description }`
-    * 추가
-      * request uri: `POST /api/labels`
-      * request data: `{ name, color, description }`
-      * response: `{ success }`
-    * 삭제
-      * request uri: `DELETE /api/labels/:num`
-      * response: `{ success }`
-    * 수정
-      * request uri: `PUT /api/labels/:num`
-      * request data: `{ name, color, description }`
-      * response: `{ success }`
-  * 마일스톤
-    * 리스트
-      * request uri: `GET /api/milestones`
-      * response:
-      ```js
-      [
-        { 
-          num, 
-          title, 
-          dueDate, 
-          description, 
-          openedIssues,
-          closedIssues
-        },
-        ...
-      ]
-      ```
-    * 추가
-      * request uri: `POST /api/milestones`
-      * request data: `{ title, dueDate, description }`
-      * response: `{ success }`
-    * 삭제
-      * request uri: `DELETE /api/milestones/:num`
-      * response: `{ success }`
-    * 수정
-      * request uri: `PUT /api/milestones/:num`
-      * request data: `{ title, dueDate, description }`
-      * response: `{ success }`
-
-### API 명세서
-- https://documenter.getpostman.com/view/12312893/TVYJ6xUf
+[ { num, name, color, description }, ... ]
+```
+### 단일 레이블 조회
+```http
+GET /api/labels/:num
+```
+- response
+```
+{ num, name, color, description }
+```
+### 레이블 추가
+```http
+POST /api/labels
+```
+- request data
+```
+{ name, color, description }
+```
+- response
+```
+{ success }
+```
+### 레이블 삭제
+```http
+DELETE /api/labels/:num
+```
+- response
+```
+{ success }
+```
+### 레이블 수정
+```http
+PUT /api/labels/:num
+```
+- request data: 
+```
+{ name, color, description }
+```
+- response
+```
+{ success }
+```
