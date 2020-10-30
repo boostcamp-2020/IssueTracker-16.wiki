@@ -57,7 +57,7 @@
 <details>
   <summary><b>🗓 Retrospective </b></summary>
   <ul>
-    <li>Week 1</li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-%ED%9A%8C%EA%B3%A0'>Week 1</a></li>
     <li>Week 2</li>
     <li>Week 3</li>
   </ul>
