@@ -55,10 +55,12 @@ code | 설명
 500 | 내부 서버 에러
 
 - response
+```
 { 
   success,
   message: 에러시에만 에러 메시지가 응답에 포함됨
 }
+```
 
 ### 수정
 ```http
@@ -78,7 +80,9 @@ code | 설명
 500 | 내부 서버 에러
 
 - response
+```
 { 
   success,
   message: 에러시에만 에러 메시지가 응답에 포함됨
 }
+```
