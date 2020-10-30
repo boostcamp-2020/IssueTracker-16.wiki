@@ -65,3 +65,25 @@ iOS
   - To do
     - API 적용 및 테스트
     - 상세 UI 구현
+
+## Day 5
+- Web (김석중, 시경덕, 양아림)
+  - Done  
+    - Label 관련 CRUD 리팩토링
+      - 코드 가독성 높임
+    - Milestone 관련 CRUD API 구현
+    - 각각의 함수 내에서 처리하던 에러를 에러 핸들러 모듈을 생성하여 한번에 처리할 수 있도록 리팩토링
+    - ncloud 서버 초기세팅
+      - docker 설치
+      - node 설치
+    - 클라우드 서버 url에 도메인 추가
+  - To do
+    - 문서 작업 예정
+      - readme
+      - wiki
+
+- iOS (최철웅, 홍경표)
+  - Done
+    - label의 변경사항을 label 리스트에서 적용
+  - To do  
+    - API 적용 
