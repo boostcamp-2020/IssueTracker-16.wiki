@@ -31,6 +31,12 @@
 - Week 2
 - Week 3
 
+### 🗓 Peer Session
+
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-peer-session)
+- Week2
+- Week3
+
 ### ⭐️ Output
 - [W1_Demo](https://github.com/boostcamp-2020/IssueTracker-16/wiki/첫-번째-주-데모)
 - W2_Demo
