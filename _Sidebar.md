@@ -10,14 +10,22 @@
 - iOS
 
 
-### 🗓 데일리 스크럼
+### 🗓 Daily Scrum
 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-daily-scrum)
 - Week 2
 - Week 3
 
-### 🗒 API details 
-- [API Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
-- [label](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Label)
-- [milestone](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone)
+### 🗒 API Details
+- [Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
+- <details>
+  <summary>details</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Label'>label</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone'>milestone</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
+
 
