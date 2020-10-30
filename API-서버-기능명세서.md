@@ -3,4 +3,4 @@
 
 ### API 명세서
 - [Label](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Label)
-- [Milestone](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Milestone)
+- [Milestone](https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone)
