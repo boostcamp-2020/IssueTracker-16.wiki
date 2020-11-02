@@ -93,7 +93,7 @@ code | 설명
 POST /api/issues
 ```
 - request data
-```json
+```json=
 { 
     title,
     content,
@@ -110,7 +110,7 @@ code | 설명
 500 | 내부 서버 에러
 
 - response
-```
+```json=
 { 
   success,
   message: 에러시에만 에러 메시지가 응답에 포함됨
@@ -130,7 +130,7 @@ code | 설명
 500 | 내부 서버 에러
 
 - response
-```
+```json=
 { 
   success,
   message: 에러시에만 에러 메시지가 응답에 포함됨
@@ -141,7 +141,7 @@ code | 설명
 PUT /api/issues/:num
 ```
 - request data: 
-```json
+```json=
 { 
 	title, 
 	milestoneNum 
