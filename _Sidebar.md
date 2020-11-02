@@ -31,7 +31,7 @@
   <summary><b>🗓 Minutes of meeting</b></summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-%ED%9A%8C%EC%9D%98%EB%A1%9D'>Week 1</a></li>
-    <li>Week 2</li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week2-%ED%9A%8C%EC%9D%98%EB%A1%9D'>Week 2</a></li>
     <li>Week 3</li>
   </ul>
 </details>
