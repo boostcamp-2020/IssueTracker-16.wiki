@@ -40,7 +40,7 @@
   <summary><b>🗓 Daily Scrum</b></summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-daily-scrum'>Week 1</a></li>
-    <li>Week 2</li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-2-daily-scrum'>Week 2</a></li>
     <li>Week 3</li>
   </ul>
 </details>
@@ -49,7 +49,7 @@
   <summary><b>🗓 Peer Session</b></summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week1-peer-session'>Week 1</a></li>
-    <li>Week 2</li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week2-peer-session'>Week 2</a></li>
     <li>Week 3</li>
   </ul>
 </details>
@@ -58,7 +58,7 @@
   <summary><b>🗓 Retrospective </b></summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-1-%ED%9A%8C%EA%B3%A0'>Week 1</a></li>
-    <li>Week 2</li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Week-2-%ED%9A%8C%EA%B3%A0'>Week 2</a></li>
     <li>Week 3</li>
   </ul>
 </details>
