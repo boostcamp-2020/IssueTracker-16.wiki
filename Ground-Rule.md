@@ -3,6 +3,7 @@
 ### Git 브랜치 전략
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
+  * 각각 dev_web, dev_iOS에서 개발 후 dev로 1일 1PR
 ### 브랜치 네이밍
 ```
 master
