@@ -1,9 +1,24 @@
-# Ground Rule
-
 ### Git 브랜치 전략
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
-  * 각각 dev_web, dev_iOS에서 개발 후 dev로 1일 1PR
+
+### 프로젝트 진행 프로세스
+1. 이슈 등록
+1. 로컬에 `feature` 브랜치 생성
+1. 로컬 작업 및 커밋 & 리모트에 푸시
+1. Pull Request (`feature` → `dev_platform`)
+1. PR에 리뷰 (Web은 최소 2명, iOS는 최소 1명의 리뷰를 받아야함)
+1. Merge (`feature` → `dev_platform`)
+1. `dev` 브랜치로 1일 1PR
+    1. Pull Request (`dev_platform` → `dev`)
+    1. PR에 리뷰
+    1. Merge (`dev_platform` → `dev`)
+1. `release` 브랜치 생성 및 최종 점검 후 서버에 배포
+1. Merge (`release` → `dev`, `release` → `master`)
+1. `master` 커밋에 버전 태깅
+    1. 배포 버전에 문제가 있을 시 `fix` 브랜치에서 작업
+    1. Merge (`fix` → `dev`, `fix` → `master`)
+
 ### 브랜치 네이밍
 ```
 master
@@ -15,6 +30,19 @@ master
         |   \_feat/iOS/{기능}
 |\_release
 ```
+
+### Conflict 발생 시 행동 요령
+- Github Pull Requests에서 GUI 환경의 Resolve Conflicts를 사용하지 않는다.
+  - Conflict를 해결하고 Merge까지 바로 해버리면 Conflict가 **정상적으로 해결이 됐는지 보장**할 수 없다.
+- 그래서 우리는 로컬에서 Conflict를 해결해서 remote에 올리기로 한다.
+  1. `feature` → `dev_platform`  PR시 Conflict 발생
+  1. 로컬의 `dev_platform` 브랜치를 최신 버전으로 업데이트한다. (`dev_platorm`: `git pull origin dev_platform`)
+  1. 로컬의 `feature` 브랜치에 `dev_platform`을 머지한다. (`feature`: `git merge dev_platform`)
+  1. Conflict이 발생하면 해결하고 Merge를 계속한다. (`feature`: `git merge --continue`)
+  1. 변경 사항을 커밋하고 푸시한다.
+  1. 올려뒀던 PR에 로컬에서 푸시한 커밋이 올라가고, Conflict files가 사라진다.
+  1. 리뷰를 받고 Merge한다.
+
 ### .gitignore 생성
   * `Swift`, `macOs`, `Xcode`, `CocoaPods`, `Node`, `react`, `Intellij`
     > https://www.toptal.com/developers/gitignore
