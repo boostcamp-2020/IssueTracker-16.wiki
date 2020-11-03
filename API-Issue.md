@@ -72,7 +72,7 @@ code | 설명
   isClosed,
   milestone: { 
     num, 
-    name, 
+    title, 
     openedIssues,
     closedIssues
   },
