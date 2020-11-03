@@ -37,12 +37,13 @@ queries when clicked filter buttons
     {
         num, 
         title, 
-        author: { num, id },
+        author: { id },
         createdAt,
         isClosed,
-        labels: [ { num, name, color }, ... ],
-        milestone: { num, name },
-        assignees: [ { num, id }, ... ]
+        labels: [ { name, color }, ... ],
+        milestone: { name },
+        assignees: [ { id }, ... ]
+        comment: { content }
     },
     ...
 ]
