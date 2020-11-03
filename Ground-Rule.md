@@ -2,7 +2,7 @@
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
 
-### 프로젝트 진행 프로세스
+### 프로젝트 진행 절차
 1. 이슈 등록
 1. 로컬에 `feature` 브랜치 생성
 1. 로컬 작업 및 커밋 & 리모트에 푸시
@@ -31,7 +31,7 @@ master
 |\_release
 ```
 
-### Conflict 발생 시 프로세스
+### Conflict 발생 시 절차
 - Github Pull Requests에서 GUI 환경의 Resolve Conflicts를 사용하지 않는다.
   - Conflict를 해결하고 Merge까지 바로 해버리면 Conflict가 **정상적으로 해결이 됐는지 보장**할 수 없다.
 - 그래서 우리는 로컬에서 Conflict를 해결해서 remote에 올리기로 한다.
