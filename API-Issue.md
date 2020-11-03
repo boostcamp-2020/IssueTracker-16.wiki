@@ -143,8 +143,8 @@ PUT /api/issues/:num
 - request data: 
 ```json=
 { 
-	title, 
-	milestoneNum 
+  title, 
+  milestoneNum 
 }
 ```
 
