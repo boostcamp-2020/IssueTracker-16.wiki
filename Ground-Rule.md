@@ -2,6 +2,18 @@
   * 여러 전략 중 몇몇 캠퍼분들에게 익숙한 Git Flow를 사용하기로 함.
     > 참고 [Git Flow 개념 이해하기](https://uxgjs.tistory.com/183)
 
+### 브랜치 네이밍
+```
+master
+|\_dev
+   |__dev_web
+        |   \_feat/server/{기능}
+        |   \_feat/client/{기능}
+   |__dev_iOS
+        |   \_feat/iOS/{기능}
+|\_release
+```
+
 ### 프로젝트 진행 절차
 1. 이슈 등록
 1. 로컬에 `feature` 브랜치 생성
@@ -18,18 +30,6 @@
 1. `master` 커밋에 버전 태깅
     1. 배포 버전에 문제가 있을 시 `fix` 브랜치에서 작업
     1. Merge (`fix` → `dev`, `fix` → `master`)
-
-### 브랜치 네이밍
-```
-master
-|\_dev
-   |__dev_web
-        |   \_feat/server/{기능}
-        |   \_feat/client/{기능}
-   |__dev_iOS
-        |   \_feat/iOS/{기능}
-|\_release
-```
 
 ### Conflict 발생 시 절차
 - Github Pull Requests에서 GUI 환경의 Resolve Conflicts를 사용하지 않는다.
