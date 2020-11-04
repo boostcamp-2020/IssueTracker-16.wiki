@@ -13,7 +13,7 @@
 - <details>
   <summary>Details</summary>
   <ul>
-    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Trouble-Shooting-For-Web'>Web</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Web-Trouble-Shooting'>Web</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/iOS-Trouble-Shooting'>iOS</a></li>
   </ul>
 </details>
