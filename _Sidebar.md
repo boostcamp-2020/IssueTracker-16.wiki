@@ -7,7 +7,7 @@
 ### ❗️Ground Rules
 - [Common](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule)
 - [Web](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule---Web)
-- iOS
+- [iOS](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule-iOS)
 
 ### 🗒 API Details
 - [Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
