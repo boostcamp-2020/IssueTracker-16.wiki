@@ -30,3 +30,9 @@
 - [참고링크][ref-link-01]에서 `Params` 항목 내 `options.include[].required` 참고
 
 [ref-link-01]:https://sequelize.org/master/class/lib/model.js~Model.html#static-method-findAll
+
+|일자|작성자|요약|
+|---|---|---|
+|2020/11/04 21:17|시경덕|`sequelize` 모델 간 관계(`associate`) 설정 시 `as` 옵션 적용|
+
+
