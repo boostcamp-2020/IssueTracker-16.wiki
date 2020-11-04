@@ -4,10 +4,19 @@
 - [DB 모델](https://github.com/boostcamp-2020/IssueTracker-16/wiki/%EB%AA%A8%EB%8D%B8-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 
 
-### ❗️Ground Rules
+### ❗️ Ground Rules
 - [Common](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule)
 - [Web](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule---Web)
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule-iOS)
+
+### 🧩 Trouble Shooting
+- <details>
+  <summary>Details</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Trouble-Shooting-For-Web'>Web</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/iOS-Trouble-Shooting'>iOS</a></li>
+  </ul>
+</details>
 
 ### 🗒 API Details
 - [Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
