@@ -33,16 +33,46 @@ iOS (최철웅, 홍경표)
   - 이슈 상세 화면 구현
 
 ## Day 3
-Web (김석중, 시경덕, 양아림)
+Web (김석중, 시경덕)
 - Done
+    - DB 시더 추가
+    - 마일스톤 단건 조회 API 구현
+    - Issue 단건 조회 API 구현
+    - Issue 전체 조회 API 진행중
+    - Conflict 발생 시 절차 정리
+    
+Web (양아림)
+- Done
+    - Client 전체 구조 설정
+    - IssueListPage 관련 컴포넌트 설정
+
+Web
+- To do
+    - Issue 전체 조회 API
+    - Controller, Service 구조 변경
+    - Client 구조 설정 
+
+iOS (최철웅)
+- Done
+    - 이슈 셀 UI 작업
+        - 문제가 조금 발견됐지만 우선은 이대로 가고 추후 수정예정
+    - edit 기능 진행 중
+    - Layout 공부
 
 - To do
+    - edit 기능 완성
+    - 네비게이터에서 상/하 버튼 클릭시 셀 이동 로직 구현
 
-
-iOS (최철웅, 홍경표)
+iOS (홍경표)
 - Done
-
+  - 댓글 네비게이터 초기 작업
+  - 이슈 추가버튼 레이아웃 수정
+  - Comment UI 대략적인 구현
 - To do
+  - 셀 swipe 기능 구현 
+  - 댓글 네비게이터 UI 구현
+  - 이슈 추가화면 UI 구현
+
 
 ## Day 4
 Web (김석중, 시경덕, 양아림)
