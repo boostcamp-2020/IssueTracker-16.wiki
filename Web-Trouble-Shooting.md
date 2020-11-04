@@ -44,7 +44,7 @@
       static associate({ Issue, User }) {
         Issue.belongsToMany(User, {
           foreignKey: 'issue_num',
-          through: 'assignments',
+          through: 'assignments', // 두 관계를 표현할 테이블 명을 동일하게 설정
           timestamps: false,
         });
       }
@@ -56,11 +56,33 @@
       static associate({ User, Issue }) {
         User.belongsToMany(Issue, {
           foreignKey: 'user_num',
-          through: 'assignments',
+          through: 'assignments', // 두 관계를 표현할 테이블 명을 동일하게 설정
           timestamps: false,
         });
       }
    }
    ```
-1. ㅇㅇ
-
+1. `model`을 통해 데이터 호출 시, 관계 데이터를 참조할 `property` 명을 `as` 옵션으로 설정
+   ```js
+   Issue.findAll({
+     include: [
+       {
+         model: User,
+         as: 'assignees', // issue['assignees'] 로 User 데이터 참조
+       },
+     ]
+   });
+   ```
+1. 데이터를 호출한 `model` 클래스의 관계 설정 옵션에서, 데이터를 호출할 때 사용한 `as` 옵션을 동일한 값으로 추가
+   ```js
+   // model/issue.js
+   class Issue extends Model {
+      ...
+      static associate({ Issue, User }) {
+        Issue.belongsToMany(User, {
+          ...
+          as: 'assignees', // include 시 설정한 as 옵션 값과 동일하게 설정
+        });
+      }
+   }
+   ```
