@@ -37,7 +37,30 @@
 
 1. `model` 클래스 내 `associate()` 메소드를 통해 관계 설정
    ```js
-   ddd
+   // model/issue.js
+   class Issue extends Model {
+      ...
+      static associate({ Issue, User }) {
+        Issue.belongsToMany(User, {
+          foreignKey: 'issue_num',
+          through: 'assignments',
+          timestamps: false,
+        });
+      }
+   }
+   
+   // model/user.js
+   class User extends Model {
+      ...
+      static associate({ User, Issue }) {
+        User.belongsToMany(Issue, {
+          foreignKey: 'user_num',
+          through: 'assignments',
+          timestamps: false,
+        });
+      }
+   }
    ```
+   - 관계 설정 시 옵션으로 외래키와 관계 정보를 위한 테이블 명(`through`) 설정
 1. ㅇㅇ
 
