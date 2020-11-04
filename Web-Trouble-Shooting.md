@@ -3,16 +3,16 @@
 |2020/11/04 02:16|시경덕|`sequelize.findByPk()` 사용 간 오류 해결|
 
 - ```js
-  sequelize.findByPk(pk, {
+  Model.findByPk(pk, {
     where: {
       isDeleted: false,
     },
   });
   ```
-- 위와 같이 사용하는 경우 실제로 호출되는 쿼리에서 `isDeleted` 조건을 무시
-- `pk` 조건 외 다른 조건이 필요한 경우 아래와 같이 `findOne()`함수를 사용해야 의도한 조건을 충족하는 데이터를 가져올 수 있음
+  위와 같이 사용하는 경우 실제로 호출되는 쿼리에서 `isDeleted` 조건을 무시
+- `pk` 조건 외 다른 조건이 필요한 경우 다음과 같이 `findOne()` 메소드를 사용해야 의도한 조건을 충족하는 데이터를 가져올 수 있음
   ```js
-  sequelize.findOne({ 
+  Model.findOne({ 
     where: {
       pk, 
       isDeleted: false 
