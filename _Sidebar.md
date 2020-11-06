@@ -10,13 +10,8 @@
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Ground-Rule-iOS)
 
 ### 🧩 Trouble Shooting
-- <details>
-  <summary>Details</summary>
-  <ul>
-    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/Web-Trouble-Shooting'>Web</a></li>
-    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/iOS-Trouble-Shooting'>iOS</a></li>
-  </ul>
-</details>
+- [Web](https://github.com/boostcamp-2020/IssueTracker-16/wiki/Web-Trouble-Shooting)
+- [iOS](https://github.com/boostcamp-2020/IssueTracker-16/wiki/iOS-Trouble-Shooting)
 
 ### 🗒 API Details
 - [Docs](https://documenter.getpostman.com/view/12312893/TVYJ6xUf)
