@@ -108,6 +108,8 @@ POST /api/issues
 code | 설명
 --- | ---
 200 | 정상적으로 생성
+400 | content 없이 요청한 경우
+500 | title 없이 요청한 경우
 500 | 내부 서버 에러
 
 - response
