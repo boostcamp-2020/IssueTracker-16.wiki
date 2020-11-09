@@ -22,6 +22,8 @@
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API---Milestone'>milestone</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Issue'>issue</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Comment'>comment</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Labeling'>labeling</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-16/wiki/API-Assignment'>assignment</a></li>
   </ul>
 </details>
 
