@@ -33,7 +33,10 @@ queries when clicked filter buttons
 
 - response
 ```json=
-[
+{
+  open
+  closed
+  issues:[
     {
         num, 
         title, 
@@ -46,7 +49,8 @@ queries when clicked filter buttons
         comment: { content }
     },
     ...
-]
+  ]
+}
 ```
 
 
