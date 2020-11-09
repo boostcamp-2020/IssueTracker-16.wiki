@@ -139,13 +139,25 @@ code | 설명
 ```
 ### 이슈 수정
 ```http
-PUT /api/issues/:num
+PATCH /api/issues/:num
 ```
-- request data: 
+- request data
+> title 수정
 ```json=
 { 
-  title, 
-  milestoneNum 
+  title
+}
+```
+> milestone 수정
+```json=
+{ 
+  milestoneNum  
+}
+```
+> status(open / closed) 수정 
+```json=
+{ 
+  isClosed
 }
 ```
 
@@ -154,8 +166,8 @@ PUT /api/issues/:num
 code | 설명
 --- | ---
 200 | 정상적으로 수정
-404 | 수정을 요청한 번호가 없는 경우
-404 | 등록을 요청한 마일스톤 번호가 없는 경우
+404 | 수정을 요청한 번호의 이슈가 없는 경우
+500 | 등록을 요청한 마일스톤 번호가 없는 경우 (내부 오류)
 500 | 내부 서버 에러
 
 - response
