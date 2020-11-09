@@ -1,20 +1,24 @@
 ### 전체 목록 조회
 ```http
-GET /api/milestones
+GET /api/milestones?isClosed
 ```
 - response
 ```
-[
-  { 
-    num, 
-    title, 
-    dueDate, 
-    description, 
-    openedIssues: 열려있는 이슈의 개수,
-    closedIssues: 닫혀있는 이슈의 개수
-  },
-  ...
-]
+{
+  open,
+  closed,
+  milestones: [
+    { 
+      num, 
+      title, 
+      dueDate, 
+      description, 
+      openedIssues: 열려있는 이슈의 개수,
+      closedIssues: 닫혀있는 이슈의 개수
+    },
+    ...
+  ]
+}
 ```
 
 ### 추가
