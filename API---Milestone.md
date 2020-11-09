@@ -68,11 +68,11 @@ code | 설명
 
 ### 수정
 ```http
-PUT /api/milestones/:num
+PATCH /api/milestones/:num
 ```
 - request data
 ```
-{ title, dueDate, description }
+{ title, dueDate, description, isClosed }
 ```
 - response status code
 
