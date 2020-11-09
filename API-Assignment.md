@@ -16,8 +16,8 @@ POST /api/assignments
 code | 설명
 --- | ---
 200 | 정상적으로 생성
-404 | `issueNum`을 주지 않았거나, 해당하는 데이터가 없을 때
-404 | `userNum`을 주지 않았거나, 해당하는 데이터가 없을 때
+404 | `issueNum`을 주지 않았거나, 요청한 번호가 없는 경우
+404 | `userNum`을 주지 않았거나, 요청한 번호가 없는 경우
 500 | 내부 서버 에러
 
 - response
@@ -41,8 +41,8 @@ POST /api/assignments/issue/:issueNum/user/:userNum
 code | 설명
 --- | ---
 200 | 정상적으로 생성
-404 | `issueNum`을 주지 않았거나, 해당하는 데이터가 없을 때
-404 | `userNum`을 주지 않았거나, 해당하는 데이터가 없을 때
+404 | `issueNum`을 주지 않았거나, 요청한 번호가 없는 경우
+404 | `userNum`을 주지 않았거나, 요청한 번호가 없는 경우
 500 | 내부 서버 에러
 
 - response
