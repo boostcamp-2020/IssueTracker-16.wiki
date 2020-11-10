@@ -80,3 +80,11 @@ master
 #     본문에 여러줄의 메시지를 작성할 땐 "-"로 구분
 # ------------------
 ```
+
+### 이슈 템플릿
+  > 참고
+  > https://soft.plusblog.co.kr/66
+
+- [Black Template](https://github.com/boostcamp-2020/IssueTracker-16/blob/dev/.github/ISSUE_TEMPLATE/blank-template.md)
+- [Current Problems and Solutions](https://github.com/boostcamp-2020/IssueTracker-16/blob/dev/.github/ISSUE_TEMPLATE/current-problems-and-solutions.md)
+- [Issue for Feature](https://github.com/boostcamp-2020/IssueTracker-16/blob/dev/.github/ISSUE_TEMPLATE/issue-for-feature-.md)
