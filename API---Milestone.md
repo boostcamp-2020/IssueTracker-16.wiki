@@ -8,7 +8,6 @@ GET /api/milestones
 }
 
 // example
-// "%2c" : comma(,)
 query = "isClosed=true"
 ```
 - response
