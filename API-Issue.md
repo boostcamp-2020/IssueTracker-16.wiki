@@ -4,12 +4,14 @@
 
 
 ```http
-GET /api/issues?query
+GET /api/issues
 ```
 
 ```js
-query {
-    is: "open" || "closed",
+?query {
+    isClosed: true || false,
+
+   //구현X
     author: "userId",
     labels: "label01,label02,...",
     milestone: "milestoneName",
@@ -19,7 +21,7 @@ query {
 
 // example
 // "%2c" : comma(,)
-query = "is=open&author=seokju2ng&labels=server%2cbug"
+query = "isClosed=false&author=seokju2ng&labels=server%2cbug"
 ```
 ```json
 queries when clicked filter buttons
