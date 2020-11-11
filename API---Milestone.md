@@ -3,9 +3,13 @@
 GET /api/milestones
 ```
 ```js
-?query{
-    isClosed=[true||false]
+?query {
+    isClosed: true || false,
 }
+
+// example
+// "%2c" : comma(,)
+query = "isClosed=true"
 ```
 - response
 ```
