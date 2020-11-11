@@ -1,9 +1,11 @@
 ### 전체 목록 조회
 ```http
 GET /api/milestones
-
-query
-?isClosed=[true||false]
+```
+```js
+?query{
+    isClosed=[true||false]
+}
 ```
 - response
 ```
