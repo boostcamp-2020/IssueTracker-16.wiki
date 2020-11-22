@@ -3,8 +3,6 @@
 
 ---
 
-## Week 2
-
 ### Autolayout
 
 - 문제
@@ -198,6 +196,3 @@ extension UIViewController {
 ```
 
 ---
-
-## Week 3
-### 
