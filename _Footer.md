@@ -1,0 +1,1 @@
+ⓒ 2020. BoostCamp Membership Group Project Team 16[[J041_김석중](https://github.com/seokju2ng), [J100_시경덕](https://github.com/skid901), [J113_양아림](https://github.com/ahrimy), [S061_최철웅](https://github.com/chelwoong), [S064_홍경표](https://github.com/kyungpyoda)] all rights reserved.
