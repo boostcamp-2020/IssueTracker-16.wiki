@@ -5,4 +5,3 @@
     <img src="https://qualitycoding.org/wp-content/uploads/2020/04/TestNaming-big-768x386.png" width="500"/>
 
 ### 병합은 Rebase가 아닌 Merge로
-- 
